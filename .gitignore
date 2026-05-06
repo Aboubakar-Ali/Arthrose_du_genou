@@ -1,0 +1,21 @@
+# Ignorer tout
+*
+
+# Garder le notebook, README et le sujet
+!notebook.ipynb
+!README.md
+!.gitignore
+
+# Garder les dossiers images et data
+!data/
+!data/**
+!data_augmented/
+!data_augmented/**
+!Eda_Results/
+!Eda_Results/**
+
+# Garder le dossier models mais exclure les gros .h5 (> 50 MB)
+!models/
+!models/**
+models/resnet50_best.h5
+models/resnet50_phase1.h5
